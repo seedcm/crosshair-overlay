@@ -10,8 +10,10 @@
 
 ## 下载
 
-- [GitHub Releases](https://github.com/seedcm/crosshair-overlay/releases/latest) 提供最新的 Windows x64 压缩包和单文件 exe。
-- 源码位于 [seedcm/crosshair-overlay](https://github.com/seedcm/crosshair-overlay)。
+- [GitHub Releases](https://github.com/seedcm/crosshair-overlay/releases/latest)
+- [Gitee 发行版](https://gitee.com/seedcm/crosshair-overlay/releases)
+- 两个发布页都提供 Windows x64 压缩包和单文件 exe。
+- 源码同时镜像在 [GitHub](https://github.com/seedcm/crosshair-overlay) 和 [Gitee](https://gitee.com/seedcm/crosshair-overlay)。
 
 ## 快速开始
 
