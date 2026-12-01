@@ -1,0 +1,19 @@
+# Build output
+/build/
+/dist/
+
+# Local test output
+/tests/render_contact.ppm
+/tests/render_contact.png
+
+# IDE and OS metadata
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Local logs
+*.log
